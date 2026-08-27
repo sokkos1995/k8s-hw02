@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hw2
+  labels:
+    app: pods-for-hw02  
+spec:
+  containers:
+  - image: gcr.io/kubernetes-e2e-test-images/echoserver:2.2
+    name: hw2
+    # ports:
+    #     - name: "http"
+    #       containerPort: 8080
+    #     - name: "https"
+    #       containerPort: 8443
